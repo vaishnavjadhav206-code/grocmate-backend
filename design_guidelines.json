@@ -1,0 +1,149 @@
+{
+  "identity": {
+    "name": "GrocMate",
+    "persona": "E1: The Anti-AI Designer",
+    "vibe": "Organic, Fresh, Smart, Non-Judgmental",
+    "archetype": "Organic & Earthy (Archetype 1)"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Figtree, Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "font-bold (700) or font-extrabold (800)",
+      "subheadings": "font-semibold (600)",
+      "body": "font-normal (400)"
+    },
+    "tracking": {
+      "headings": "tracking-tight (-0.02em)",
+      "overline": "tracking-widest (0.1em) uppercase"
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl",
+      "h2": "text-3xl md:text-4xl",
+      "h3": "text-2xl",
+      "body": "text-base leading-relaxed"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#4A7C59",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F3F4F1",
+      "secondary_foreground": "#2D312F",
+      "accent": "#E07A5F",
+      "accent_foreground": "#FFFFFF",
+      "background": "#F9F7F2",
+      "foreground": "#2D312F",
+      "muted": "#E5E7EB",
+      "muted_foreground": "#6B7280",
+      "card": "#FFFFFF",
+      "card_foreground": "#2D312F",
+      "border": "#E2E4E0",
+      "input": "#F3F4F1",
+      "ring": "#4A7C59"
+    },
+    "semantic": {
+      "success": "#4A7C59",
+      "warning": "#E07A5F",
+      "error": "#D64045",
+      "info": "#3D5A80"
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, #F9F7F2 0%, #E8EFE9 100%)",
+      "card_hover": "linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(74,124,89,0.05) 100%)"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-16",
+      "section_gap": "gap-12 md:gap-24",
+      "item_gap": "gap-4 md:gap-6"
+    },
+    "grid": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "bento_hero": "col-span-full md:col-span-2 lg:col-span-3 row-span-2",
+      "bento_sidebar": "col-span-1 row-span-2"
+    },
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full",
+      "card": "rounded-3xl"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#4A7C59] hover:bg-[#3A6346] text-white rounded-full px-8 py-6 font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1",
+      "secondary": "bg-[#F3F4F1] hover:bg-[#E5E7EB] text-[#2D312F] rounded-full px-6 py-4 font-medium border border-transparent hover:border-[#4A7C59]/20 transition-all",
+      "ghost": "hover:bg-[#4A7C59]/10 text-[#4A7C59] hover:text-[#3A6346]"
+    },
+    "cards": {
+      "base": "bg-white rounded-3xl border border-[#E2E4E0] shadow-sm hover:shadow-md transition-all duration-300",
+      "glass": "bg-white/70 backdrop-blur-xl border border-white/40 shadow-lg"
+    },
+    "inputs": {
+      "base": "bg-[#F3F4F1] border-transparent focus:border-[#4A7C59] focus:ring-2 focus:ring-[#4A7C59]/20 rounded-xl h-12 px-4 transition-all"
+    },
+    "badges": {
+      "expiry_soon": "bg-[#E07A5F]/10 text-[#E07A5F] border border-[#E07A5F]/20",
+      "fresh": "bg-[#4A7C59]/10 text-[#4A7C59] border border-[#4A7C59]/20"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(74, 124, 89, 0.05)",
+      "float": "0 20px 40px -4px rgba(74, 124, 89, 0.1)"
+    },
+    "textures": {
+      "grain": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E\")"
+    },
+    "motion": {
+      "hover_lift": "hover:-translate-y-1 transition-transform duration-300 ease-out",
+      "fade_in": "animate-in fade-in duration-500 slide-in-from-bottom-4"
+    }
+  },
+  "image_urls": {
+    "hero_dashboard": {
+      "url": "https://images.unsplash.com/photo-1758874959993-a3dd2df6cde5",
+      "alt": "Grandmother and granddaughter cooking together",
+      "usage": "Main dashboard welcome banner or hero section background"
+    },
+    "empty_state": {
+      "url": "https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9",
+      "alt": "Paper grocery bag with fresh food",
+      "usage": "Empty list state or shopping mode background"
+    },
+    "waste_analysis": {
+      "url": "https://images.unsplash.com/photo-1563865618882-d30d6f49917d",
+      "alt": "Artistic flat lay of produce",
+      "usage": "Background or header for the Waste Analysis / Insights page"
+    },
+    "fresh_produce": {
+      "url": "https://images.unsplash.com/photo-1762565594570-f525e80765f4",
+      "alt": "Fresh broccoli",
+      "usage": "Decorative element for 'Fresh' category or healthy tips"
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": "Implement a 'Light Mode' first design. Use the 'Organic & Earthy' palette. Avoid pure black; use dark charcoal/olive. Use generous padding.",
+    "dashboard": "Use a Bento Grid layout. The 'Waste Score' should be a prominent card. Use the 'hero_dashboard' image as a welcoming header.",
+    "inventory": "Create a clean list view. Use color-coded badges for expiry status (Green > 7 days, Yellow < 3 days, Red < 1 day).",
+    "waste_analysis": "Use Recharts for data visualization. Style charts with the palette colors (Sage for consumed, Terracotta for wasted). Use the 'waste_analysis' image as a subtle background or header.",
+    "components": "Customize Shadcn components to match the 'rounded-3xl' and 'rounded-full' aesthetic. Override default borders with softer colors.",
+    "accessibility": "Ensure text contrast is high (4.5:1). Use 'data-testid' on all interactive elements."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures and noise overlays.",
+    "Prioritize using pre-existing components from src/components/ui.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports.",
+    "Use sonner for toasts."
+  ]
+}
